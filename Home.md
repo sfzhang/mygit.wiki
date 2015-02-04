@@ -5,7 +5,7 @@
 
 [DOI](http://en.wikipedia.org/wiki/Digital_object_identifier)
 
-![龙猫](http://img5.imgtn.bdimg.com/it/u=1379610368,380032359&fm=23&gp=0.jpg)
+![龙猫](http://img2.duitang.com/uploads/item/201204/07/20120407174242_4ihEw.jpeg)
 
 **Bold**
 
